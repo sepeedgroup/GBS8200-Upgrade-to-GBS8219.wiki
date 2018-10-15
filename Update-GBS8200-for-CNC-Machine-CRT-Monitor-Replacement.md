@@ -12,7 +12,7 @@ heidenhain
 
 See the link below.
 
-http://uupload.ir/view/3ggk_ver_1_update_steps_gbs8200=gbs8219.rar
+https://oldbrowser.files.fm/u/hr5gee9u
 
 RAR password:  0123456789
 
